@@ -1,0 +1,14 @@
+{
+  "name": "cc-hard-stop-notif",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Dev tooling for the cc-hard-stop-notif Claude Code plugin",
+  "scripts": {
+    "test": "bats tests",
+    "lint": "shellcheck plugins/cc-hard-stop-notif/hooks/scripts/*.sh"
+  },
+  "devDependencies": {
+    "bats": "^1.11.0",
+    "shellcheck": "^3.0.0"
+  }
+}

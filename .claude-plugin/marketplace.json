@@ -1,0 +1,16 @@
+{
+  "name": "andreidavid-hard-stop-notif",
+  "description": "Plugins by Andrei David — notification on Claude Code hard stops.",
+  "owner": {
+    "name": "Andrei David",
+    "email": "andrei.david@gmail.com"
+  },
+  "plugins": [
+    {
+      "name": "cc-hard-stop-notif",
+      "source": "./plugins/cc-hard-stop-notif",
+      "description": "Rings the user's notifier when a hook hard-stops a Claude Code turn.",
+      "version": "0.1.0"
+    }
+  ]
+}
