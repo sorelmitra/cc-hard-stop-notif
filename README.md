@@ -9,6 +9,23 @@ A Claude Code plugin that emits the user's notification and sound when a hook ha
 
 Tested with macOS only.
 
+## Install
+
+```text
+/plugin marketplace add sorelmitra/cc-hard-stop-notif
+/plugin install cc-hard-stop-notif@sorelmitra-hard-stop-notif
+/reload-plugins
+```
+
+`sorelmitra-hard-stop-notif` is the marketplace name, not a typo. `/reload-plugins` is required — Claude Code won't pick up the hooks until you run it.
+
+Pull updates later with:
+
+```text
+/plugin marketplace update sorelmitra-hard-stop-notif
+/reload-plugins
+```
+
 ## Settings
 
 `${CLAUDE_CONFIG_DIR:-~/.claude}/cc-hard-stop-notif/settings.json` (hand-edited; invalid settings disable the plugin, they never break a session):
@@ -45,6 +62,16 @@ jq -r 'select(.type=="attachment") | .attachment.type' ~/.claude/projects/<proje
 ```
 
 ## Development
+
+Local install from a clone (sideload):
+
+```text
+/plugin marketplace add /path/to/cc-hard-stop-notif
+/plugin install cc-hard-stop-notif@sorelmitra-hard-stop-notif
+/reload-plugins
+```
+
+Tests:
 
 - `npm install` once, then `npm test` (bats) and `npm run lint` (shellcheck).
 - Run the suite from a normal terminal: two tests need a real process table (`ps`/`pgrep`), which sandboxed environments may block.
