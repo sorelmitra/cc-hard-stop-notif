@@ -23,6 +23,7 @@ Pull updates later with:
 
 ```text
 /plugin marketplace update sorelmitra-hard-stop-notif
+/plugin update cc-hard-stop-notif@sorelmitra-hard-stop-notif
 /reload-plugins
 ```
 
