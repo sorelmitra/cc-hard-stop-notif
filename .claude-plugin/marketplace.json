@@ -1,9 +1,9 @@
 {
-  "name": "andreidavid-hard-stop-notif",
-  "description": "Plugins by Andrei David — notification on Claude Code hard stops.",
+  "name": "sorelmitra-hard-stop-notif",
+  "description": "Plugins by Sorel Mitra — notification on Claude Code hard stops.",
   "owner": {
-    "name": "Andrei David",
-    "email": "andrei.david@gmail.com"
+    "name": "Sorel Mitra",
+    "email": "sorelmitra@yahoo.com"
   },
   "plugins": [
     {

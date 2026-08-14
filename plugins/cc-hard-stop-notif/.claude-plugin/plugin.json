@@ -3,9 +3,9 @@
   "description": "Rings the user's notifier when a hook hard-stops a Claude Code turn ({\"continue\": false}). No hook event fires on a hard stop, so a per-session watcher follows the transcript and rings on each hard-stop record.",
   "version": "0.1.0",
   "author": {
-    "name": "Andrei David"
+    "name": "Sorel Mitra"
   },
   "license": "MIT",
-  "homepage": "https://github.com/andreidavid/cc-hard-stop-notif",
-  "repository": "https://github.com/andreidavid/cc-hard-stop-notif"
+  "homepage": "https://github.com/sorelmitra/cc-hard-stop-notif",
+  "repository": "https://github.com/sorelmitra/cc-hard-stop-notif"
 }
